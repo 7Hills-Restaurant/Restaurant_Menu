@@ -4,6 +4,7 @@
  import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 
  const Contact: React.FC = () => {
+ }
 +  const { t } = useTranslation();
 +
    return (
@@ -83,3 +84,4 @@
 +            <h2 className="text-4xl font-bold text-red-900 mb-4">{t('contact.findUs')}</h2>
              <div className="w-24 h-1 bg-yellow-500 mx-auto"></div>
            </div>
+   )

@@ -4,6 +4,7 @@
  import { MapPin, Phone, Mail, Facebook, Instagram, Twitter } from 'lucide-react';
 
  const Footer: React.FC = () => {
+ }
 +  const { t } = useTranslation();
 +
    return (
@@ -60,6 +61,8 @@
       
              </div>
              <p className="mt-6 text-gray-300">
+     }
+   )
 -              Stay connected for special offers, events, and new menu items!
 +              {t('contact.stayConnected')}
              </p>
