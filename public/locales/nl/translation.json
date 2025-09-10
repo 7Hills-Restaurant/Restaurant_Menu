@@ -81,5 +81,9 @@
     "visitUs": "Bezoek Ons",
     "contactInformation": "Contactinformatie",
     "hoursOfOperation": "Openingstijden"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Er is een fout opgetreden"
   }
 }

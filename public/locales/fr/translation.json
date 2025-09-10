@@ -81,5 +81,9 @@
     "visitUs": "Visitez-Nous",
     "contactInformation": "Informations de Contact",
     "hoursOfOperation": "Heures d'Ouverture"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite"
   }
 }

@@ -81,5 +81,9 @@
     "visitUs": "Visit Us",
     "contactInformation": "Contact Information",
     "hoursOfOperation": "Hours of Operation"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred"
   }
 }
