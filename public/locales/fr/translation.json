@@ -1,0 +1,85 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "menu": "Menu",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcomeMessage": "Bienvenue au Restaurant Indien 7 Hills",
+    "subtitle": "Découvrez les saveurs authentiques de l'Inde au cœur de Louvain. Des épices aromatiques aux recettes traditionnelles, nous vous proposons un voyage culinaire qui célèbre le riche patrimoine de la cuisine indienne.",
+    "exploreMenu": "Explorer le Menu",
+    "callNow": "Appelez Maintenant"
+  },
+  "featuredDishes": {
+    "title": "Plats Vedettes",
+    "subtitle": "Découvrez nos plats les plus populaires qui mettent en valeur les saveurs authentiques de l'Inde",
+    "exploreFullMenu": "Explorer Notre Menu Complet"
+  },
+  "menuCategories": {
+    "title": "Catégories du Menu",
+    "subtitle": "Explorez nos diverses catégories de menu, chacune offrant des saveurs indiennes authentiques"
+  },
+  "cta": {
+    "title": "Prêt à Découvrir la Cuisine Indienne Authentique ?",
+    "subtitle": "Visitez-nous aujourd'hui et embarquez pour un voyage culinaire à travers les saveurs diverses de l'Inde",
+    "contactUs": "Nous Contacter",
+    "viewFullMenu": "Voir le Menu Complet"
+  },
+  "about": {
+    "title": "À Propos de 7 Hills",
+    "subtitle": "Apporter les saveurs indiennes authentiques à votre table",
+    "ourStory": "Notre Histoire",
+    "storyText1": "Nous sommes deux amis réunis par une passion partagée pour la cuisine et un dévouement à servir les autres. Ce restaurant est notre rêve devenu réalité — un endroit où chaque plat est préparé avec soin, et chaque invité est traité comme de la famille.",
+    "storyText2": "Nous vivons selon la croyance \"Atithi Devo Bhava\" — l'invité est Dieu — donc votre confort et votre satisfaction seront toujours notre priorité absolue. De la cuisine à votre table, nous visons à servir non seulement de la nourriture, mais de la chaleur, du bonheur et des saveurs inoubliables.",
+    "ourValues": "Nos Valeurs",
+    "authenticFlavors": "Saveurs Authentiques",
+    "authenticFlavorsDesc": "Nous utilisons des recettes traditionnelles et des épices importées pour garantir que chaque plat offre le goût authentique de l'Inde.",
+    "expertChefs": "Chefs Experts",
+    "expertChefsDesc": "Nos maîtres chefs apportent des décennies d'expérience et des techniques de cuisine traditionnelles à chaque plat.",
+    "freshIngredients": "Ingrédients Frais",
+    "freshIngredientsDesc": "Nous nous approvisionnons quotidiennement en ingrédients les plus fins et les plus frais pour garantir la plus haute qualité dans chaque repas."
+  },
+  "contact": {
+    "title": "Nous Contacter",
+    "subtitle": "Visitez-nous aujourd'hui et découvrez le goût authentique de l'Inde",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "hours": "Horaires",
+    "findUs": "Nous Trouver",
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche",
+    "closed": "Fermé",
+    "followUs": "Suivez-Nous",
+    "stayConnected": "Restez connecté pour les offres spéciales, les événements et les nouveaux éléments du menu !",
+    "copyright": "© 2025 Restaurant Indien 7 Hills. Tous droits réservés. | Apporter les saveurs indiennes authentiques à votre table."
+  },
+  "menu": {
+    "title": "Notre Menu",
+    "subtitle": "Découvrez les saveurs indiennes authentiques élaborées avec des recettes traditionnelles",
+    "searchPlaceholder": "Rechercher des plats...",
+    "allCategories": "Toutes les Catégories",
+    "allSubcategories": "Toutes les Sous-catégories",
+    "all": "Tout",
+    "veg": "Végétarien",
+    "nonVeg": "Non-Végétarien",
+    "sortByName": "Trier par Nom",
+    "priceLowToHigh": "Prix : Croissant",
+    "priceHighToLow": "Prix : Décroissant",
+    "showingResults": "Affichage de {{count}} plat",
+    "showingResults_plural": "Affichage de {{count}} plats",
+    "noDishesFound": "Aucun plat trouvé",
+    "tryAdjusting": "Essayez d'ajuster votre recherche ou vos filtres"
+  },
+  "footer": {
+    "visitUs": "Visitez-Nous",
+    "contactInformation": "Informations de Contact",
+    "hoursOfOperation": "Heures d'Ouverture"
+  }
+}

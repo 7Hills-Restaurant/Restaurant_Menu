@@ -1,0 +1,85 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "Over Ons",
+    "menu": "Menu",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcomeMessage": "Welkom bij 7 Hills Indiaas Restaurant",
+    "subtitle": "Ervaar de authentieke smaken van India in het hart van Leuven. Van aromatische kruiden tot traditionele recepten, we brengen je een culinaire reis die het rijke erfgoed van de Indiase keuken viert.",
+    "exploreMenu": "Verken Menu",
+    "callNow": "Bel Nu"
+  },
+  "featuredDishes": {
+    "title": "Uitgelichte Gerechten",
+    "subtitle": "Ontdek onze meest populaire gerechten die de authentieke smaken van India tonen",
+    "exploreFullMenu": "Verken Ons Volledige Menu"
+  },
+  "menuCategories": {
+    "title": "Menu Categorieën",
+    "subtitle": "Verken onze diverse menu categorieën, elk met authentieke Indiase smaken"
+  },
+  "cta": {
+    "title": "Klaar om Authentieke Indiase Keuken te Ervaren?",
+    "subtitle": "Bezoek ons vandaag en begin aan een culinaire reis door de diverse smaken van India",
+    "contactUs": "Neem Contact Op",
+    "viewFullMenu": "Bekijk Volledig Menu"
+  },
+  "about": {
+    "title": "Over 7 Hills",
+    "subtitle": "Authentieke Indiase smaken naar uw tafel brengen",
+    "ourStory": "Ons Verhaal",
+    "storyText1": "We zijn twee vrienden die samenkomen door een gedeelde passie voor koken en toewijding aan het dienen van anderen. Dit restaurant is onze droom die uitkomt — een plek waar elk gerecht met zorg wordt gemaakt, en elke gast wordt behandeld als familie.",
+    "storyText2": "We leven volgens het geloof \"Atithi Devo Bhava\" — de gast is God — dus uw comfort en tevredenheid zullen altijd onze topprioriteit zijn. Van de keuken naar uw tafel, we streven ernaar niet alleen voedsel te serveren, maar warmte, geluk en onvergetelijke smaken.",
+    "ourValues": "Onze Waarden",
+    "authenticFlavors": "Authentieke Smaken",
+    "authenticFlavorsDesc": "We gebruiken traditionele recepten en geïmporteerde kruiden om ervoor te zorgen dat elk gerecht de authentieke smaak van India levert.",
+    "expertChefs": "Expert Koks",
+    "expertChefsDesc": "Onze meester koks brengen decennia van ervaring en traditionele kooktechnieken naar elk gerecht.",
+    "freshIngredients": "Verse Ingrediënten",
+    "freshIngredientsDesc": "We halen dagelijks de beste en verste ingrediënten om de hoogste kwaliteit in elke maaltijd te garanderen."
+  },
+  "contact": {
+    "title": "Neem Contact Op",
+    "subtitle": "Bezoek ons vandaag en ervaar de authentieke smaak van India",
+    "address": "Adres",
+    "phone": "Telefoon",
+    "email": "Email",
+    "hours": "Openingstijden",
+    "findUs": "Vind Ons",
+    "monday": "Maandag",
+    "tuesday": "Dinsdag",
+    "wednesday": "Woensdag",
+    "thursday": "Donderdag",
+    "friday": "Vrijdag",
+    "saturday": "Zaterdag",
+    "sunday": "Zondag",
+    "closed": "Gesloten",
+    "followUs": "Volg Ons",
+    "stayConnected": "Blijf verbonden voor speciale aanbiedingen, evenementen en nieuwe menu-items!",
+    "copyright": "© 2025 7 Hills Indiaas Restaurant. Alle rechten voorbehouden. | Authentieke Indiase smaken naar uw tafel brengen."
+  },
+  "menu": {
+    "title": "Ons Menu",
+    "subtitle": "Ontdek authentieke Indiase smaken gemaakt met traditionele recepten",
+    "searchPlaceholder": "Zoek naar gerechten...",
+    "allCategories": "Alle Categorieën",
+    "allSubcategories": "Alle Subcategorieën",
+    "all": "Alle",
+    "veg": "Vegetarisch",
+    "nonVeg": "Niet-Vegetarisch",
+    "sortByName": "Sorteer op Naam",
+    "priceLowToHigh": "Prijs: Laag naar Hoog",
+    "priceHighToLow": "Prijs: Hoog naar Laag",
+    "showingResults": "{{count}} gerecht weergeven",
+    "showingResults_plural": "{{count}} gerechten weergeven",
+    "noDishesFound": "Geen gerechten gevonden",
+    "tryAdjusting": "Probeer uw zoekopdracht of filters aan te passen"
+  },
+  "footer": {
+    "visitUs": "Bezoek Ons",
+    "contactInformation": "Contactinformatie",
+    "hoursOfOperation": "Openingstijden"
+  }
+}

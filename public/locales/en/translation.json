@@ -1,0 +1,85 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "menu": "Menu",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcomeMessage": "Welcome to 7 Hills Indian Restaurant",
+    "subtitle": "Experience the authentic flavors of India in the heart of Leuven. From aromatic spices to traditional recipes, we bring you a culinary journey that celebrates the rich heritage of Indian cuisine.",
+    "exploreMenu": "Explore Menu",
+    "callNow": "Call Now"
+  },
+  "featuredDishes": {
+    "title": "Featured Dishes",
+    "subtitle": "Discover our most popular dishes that showcase the authentic flavors of India",
+    "exploreFullMenu": "Explore Our Full Menu"
+  },
+  "menuCategories": {
+    "title": "Menu Categories",
+    "subtitle": "Explore our diverse menu categories, each offering authentic Indian flavors"
+  },
+  "cta": {
+    "title": "Ready to Experience Authentic Indian Cuisine?",
+    "subtitle": "Visit us today and embark on a culinary journey through the diverse flavors of India",
+    "contactUs": "Contact Us",
+    "viewFullMenu": "View Full Menu"
+  },
+  "about": {
+    "title": "About 7 Hills",
+    "subtitle": "Bringing authentic Indian flavors to your table",
+    "ourStory": "Our Story",
+    "storyText1": "We're two friends brought together by a shared passion for cooking and a dedication to serving others. This restaurant is our dream come true — a place where every dish is made with care, and every guest is treated like family.",
+    "storyText2": "We live by the belief \"Atithi Devo Bhava\" — the guest is God — so your comfort and satisfaction will always be our top priority. From the kitchen to your table, we aim to serve not just food, but warmth, happiness, and unforgettable flavors.",
+    "ourValues": "Our Values",
+    "authenticFlavors": "Authentic Flavors",
+    "authenticFlavorsDesc": "We use traditional recipes and imported spices to ensure every dish delivers the authentic taste of India.",
+    "expertChefs": "Expert Chefs",
+    "expertChefsDesc": "Our master chefs bring decades of experience and traditional cooking techniques to every dish.",
+    "freshIngredients": "Fresh Ingredients",
+    "freshIngredientsDesc": "We source the finest and freshest ingredients daily to ensure the highest quality in every meal."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Visit us today and experience the authentic taste of India",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Hours",
+    "findUs": "Find Us",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "followUs": "Follow Us",
+    "stayConnected": "Stay connected for special offers, events, and new menu items!",
+    "copyright": "© 2025 7 Hills Indian Restaurant. All rights reserved. | Bringing authentic Indian flavors to your table."
+  },
+  "menu": {
+    "title": "Our Menu",
+    "subtitle": "Discover authentic Indian flavors crafted with traditional recipes",
+    "searchPlaceholder": "Search for dishes...",
+    "allCategories": "All Categories",
+    "allSubcategories": "All Subcategories",
+    "all": "All",
+    "veg": "Veg",
+    "nonVeg": "Non-Veg",
+    "sortByName": "Sort by Name",
+    "priceLowToHigh": "Price: Low to High",
+    "priceHighToLow": "Price: High to Low",
+    "showingResults": "Showing {{count}} dish",
+    "showingResults_plural": "Showing {{count}} dishes",
+    "noDishesFound": "No dishes found",
+    "tryAdjusting": "Try adjusting your search or filters"
+  },
+  "footer": {
+    "visitUs": "Visit Us",
+    "contactInformation": "Contact Information",
+    "hoursOfOperation": "Hours of Operation"
+  }
+}
