@@ -60,7 +60,11 @@ const Menu: React.FC = () => {
           // hot drinks / hot beverages and common hot drink names
           'hot drink', 'hot-drink', 'hot-drinks', 'hotdrink', 'hotdrinks',
           'hot beverage', 'hot-beverage', 'hot-beverages', 'hotbeverage', 'hotbeverages',
-          'tea', 'coffee', 'chai', 'espresso', 'latte', 'cappuccino'
+          'tea', 'coffee', 'chai', 'espresso', 'latte', 'cappuccino',
+          // alcoholic beverages / wine
+          'wine', 'bottle wine', 'bottle-wine', 'bottlewine', 'wine bottle', 'wine-bottle', 'winebottle',
+          'alcohol', 'alcoholic', 'alcohol-drink', 'alcohol-drinks', 'alcoholic-beverage',
+          'beer', 'beers', 'spirits', 'liquor', 'vodka', 'rum', 'whisky', 'whiskey', 'gin', 'cocktail', 'cocktails'
         ]);
 
         const normalizedItems = (itemsResponse.data as any[]).map((raw: any) => {
