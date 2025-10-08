@@ -19,6 +19,7 @@ interface MenuItem {
   category: Category; // The category is a populated object
   subcategory?: string;
   isVeg: boolean;
+  isDietaryNeutral?: boolean;
   image: {
     url: string;
   };
@@ -51,7 +52,34 @@ const Menu: React.FC = () => {
           axios.get<Category[]>(`${API_URL}/categories`)
         ]);
 
-        setMenuItems(itemsResponse.data);
+        // Normalize items: coerce isVeg to boolean and mark neutral categories
+        const neutralCategoryKeys = new Set([
+          'dessert', 'desserts',
+          'soft drink', 'soft-drink', 'soft-drinks', 'softdrink', 'softdrinks',
+          'drink', 'drinks', 'beverage', 'beverages',
+          // hot drinks / hot beverages and common hot drink names
+          'hot drink', 'hot-drink', 'hot-drinks', 'hotdrink', 'hotdrinks',
+          'hot beverage', 'hot-beverage', 'hot-beverages', 'hotbeverage', 'hotbeverages',
+          'tea', 'coffee', 'chai', 'espresso', 'latte', 'cappuccino'
+        ]);
+
+        const normalizedItems = (itemsResponse.data as any[]).map((raw: any) => {
+          const categoryName = (raw.category && (raw.category.id_name || raw.category.name) || '').toString().toLowerCase();
+
+          const isDietaryNeutral = neutralCategoryKeys.has(categoryName) || neutralCategoryKeys.has((raw.category && raw.category.name || '').toString().toLowerCase());
+
+          const isVeg = typeof raw.isVeg === 'boolean'
+            ? raw.isVeg
+            : ['veg', 'vegetarian', 'true', 'yes', '1'].includes(String(raw.isVeg).toLowerCase());
+
+          return {
+            ...raw,
+            isVeg,
+            isDietaryNeutral
+          } as MenuItem;
+        });
+
+        setMenuItems(normalizedItems);
         setMenuCategories(categoriesResponse.data);
         setError(null);
       } catch (err) {
@@ -70,9 +98,11 @@ const Menu: React.FC = () => {
     let filtered = menuItems.filter(item => {
       const matchesCategory = selectedCategory === 'all' || item.category?.id_name === selectedCategory;
       const matchesSubcategory = selectedSubcategory === 'all' || item.subcategory === selectedSubcategory;
+      // If an item belongs to a neutral category (desserts/soft drinks/etc.) it
+      // should not be considered veg or non-veg for filtering purposes.
       const matchesDietary = dietaryFilter === 'all' || 
-        (dietaryFilter === 'veg' && item.isVeg) ||
-        (dietaryFilter === 'non-veg' && !item.isVeg);
+        (dietaryFilter === 'veg' && !item.isDietaryNeutral && item.isVeg) ||
+        (dietaryFilter === 'non-veg' && !item.isDietaryNeutral && !item.isVeg);
       const matchesSearch = item.name.toLowerCase().includes(searchTerm.toLowerCase());
       
       return matchesSearch && matchesCategory && matchesSubcategory && matchesDietary;
@@ -218,11 +248,11 @@ const Menu: React.FC = () => {
                     €{item.price.toFixed(2)}
                   </div>
                   <div className="absolute top-2 left-2">
-                    {item.isVeg ? (
+                    {!item.isDietaryNeutral && (item.isVeg ? (
                       <div className="p-1 bg-green-500 rounded-full"><Leaf size={14} className="text-white" /></div>
                     ) : (
                       <div className="p-1 bg-red-500 rounded-full"><UtensilsCrossed size={14} className="text-white" /></div>
-                    )}
+                    ))}
                   </div>
                 </div>
                 <div className="p-4">

@@ -91,6 +91,7 @@ const Home: React.FC = () => {
                 Welcome to
                 <span className="block text-yellow-300">7 Hills</span>
                 <span className="text-3xl lg:text-4xl">Indian Restaurant</span>
+                <img src="/halal.png" alt="Halal" className="inline-block w-16 h-16 ml-4 -mt-2" />
               </h1>
               <p className="mb-8 text-xl leading-relaxed text-orange-100">
                 Experience the authentic flavors of India in the heart of Leuven. 
