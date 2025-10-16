@@ -1,8 +1,8 @@
-import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
+import ScrollToTop from './components/ScrollToTop';
 
 import About from './pages/About';
 import Contact from './pages/Contact';
@@ -10,7 +10,8 @@ import Menu from './pages/Menu';
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-cream text-gray-800">
+      <div className="min-h-screen text-gray-800 bg-cream">
+        <ScrollToTop />
         <Header />
         <main className="min-h-screen">
           <Routes>

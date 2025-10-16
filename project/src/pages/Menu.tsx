@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import axios from 'axios';
-import { Search, ChevronDown, Leaf, UtensilsCrossed } from 'lucide-react';
+import { Search, ChevronDown, Leaf, Trees, Tag, UtensilsCrossed } from 'lucide-react';
 
 // --- Type Definitions for API Data ---
 // It's a best practice to define the shape of your data.
@@ -19,6 +19,7 @@ interface MenuItem {
   category: Category; // The category is a populated object
   subcategory?: string;
   isVeg: boolean;
+  isVegan?: boolean;
   isDietaryNeutral?: boolean;
   image: {
     url: string;
@@ -40,7 +41,7 @@ const Menu: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState<string>('');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [selectedSubcategory, setSelectedSubcategory] = useState<string>('all');
-  const [dietaryFilter, setDietaryFilter] = useState<'all' | 'veg' | 'non-veg'>('all');
+  const [dietaryFilter, setDietaryFilter] = useState<'all' | 'veg' | 'vegan' | 'non-veg'>('all');
   const [sortBy, setSortBy] = useState<'name' | 'price-low' | 'price-high'>('name');
   
   // --- Data Fetching Effect ---
@@ -70,15 +71,56 @@ const Menu: React.FC = () => {
         const normalizedItems = (itemsResponse.data as any[]).map((raw: any) => {
           const categoryName = (raw.category && (raw.category.id_name || raw.category.name) || '').toString().toLowerCase();
 
-          const isDietaryNeutral = neutralCategoryKeys.has(categoryName) || neutralCategoryKeys.has((raw.category && raw.category.name || '').toString().toLowerCase());
+          // Determine neutral categories by category name
+          const categoryNeutral = neutralCategoryKeys.has(categoryName) || neutralCategoryKeys.has((raw.category && raw.category.name || '').toString().toLowerCase());
 
-          const isVeg = typeof raw.isVeg === 'boolean'
-            ? raw.isVeg
-            : ['veg', 'vegetarian', 'true', 'yes', '1'].includes(String(raw.isVeg).toLowerCase());
+          // Prefer canonical foodType from backend when available. Expected values: 'veg', 'non-veg', 'vegan', 'none'
+          const foodType = (raw.foodType || raw.canonicalFoodType || '').toString().toLowerCase();
+
+          let isVeg: boolean;
+          let isVegan: boolean;
+          let isDietaryNeutral: boolean = categoryNeutral;
+
+          if (foodType) {
+            switch (foodType) {
+              case 'veg':
+              case 'vegetarian':
+                isVeg = true;
+                isVegan = false;
+                isDietaryNeutral = false;
+                break;
+              case 'vegan':
+                isVeg = true; // vegan items are also veg
+                isVegan = true;
+                isDietaryNeutral = false;
+                break;
+              case 'non-veg':
+              case 'nonveg':
+              case 'non vegetarian':
+              case 'non-vegetarian':
+                isVeg = false;
+                isVegan = false;
+                isDietaryNeutral = false;
+                break;
+              case 'none':
+              default:
+                // 'none' or unknown: treat as dietary-neutral (no veg/non-veg/vegan classification)
+                isVeg = false;
+                isVegan = false;
+                isDietaryNeutral = true;
+                break;
+            }
+          } else {
+            // If foodType is missing, do not attempt heuristic mapping — rely on category neutrality only
+            isVeg = false;
+            isVegan = false;
+            isDietaryNeutral = categoryNeutral;
+          }
 
           return {
             ...raw,
             isVeg,
+            isVegan,
             isDietaryNeutral
           } as MenuItem;
         });
@@ -103,9 +145,10 @@ const Menu: React.FC = () => {
       const matchesCategory = selectedCategory === 'all' || item.category?.id_name === selectedCategory;
       const matchesSubcategory = selectedSubcategory === 'all' || item.subcategory === selectedSubcategory;
       // If an item belongs to a neutral category (desserts/soft drinks/etc.) it
-      // should not be considered veg or non-veg for filtering purposes.
+      // should not be considered veg/non-veg/vegan for filtering purposes.
       const matchesDietary = dietaryFilter === 'all' || 
         (dietaryFilter === 'veg' && !item.isDietaryNeutral && item.isVeg) ||
+        (dietaryFilter === 'vegan' && !item.isDietaryNeutral && item.isVegan) ||
         (dietaryFilter === 'non-veg' && !item.isDietaryNeutral && !item.isVeg);
       const matchesSearch = item.name.toLowerCase().includes(searchTerm.toLowerCase());
       
@@ -213,6 +256,7 @@ const Menu: React.FC = () => {
               <div className="flex p-1 bg-gray-100 rounded-lg">
                 <button onClick={() => setDietaryFilter('all')} className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${ dietaryFilter === 'all' ? 'bg-white text-gray-900 shadow-sm' : 'text-gray-600 hover:text-gray-900' }`}> All </button>
                 <button onClick={() => setDietaryFilter('veg')} className={`px-4 py-2 rounded-md text-sm font-medium transition-colors flex items-center gap-1 ${ dietaryFilter === 'veg' ? 'bg-white text-green-600 shadow-sm' : 'text-gray-600 hover:text-gray-900' }`}><Leaf size={16} /> Veg </button>
+                <button onClick={() => setDietaryFilter('vegan')} className={`px-4 py-2 rounded-md text-sm font-medium transition-colors flex items-center gap-1 ${ dietaryFilter === 'vegan' ? 'bg-white text-emerald-600 shadow-sm' : 'text-gray-600 hover:text-gray-900' }`}><Trees size={16} /> Vegan </button>
                 <button onClick={() => setDietaryFilter('non-veg')} className={`px-4 py-2 rounded-md text-sm font-medium transition-colors flex items-center gap-1 ${ dietaryFilter === 'non-veg' ? 'bg-white text-red-600 shadow-sm' : 'text-gray-600 hover:text-gray-900' }`}><UtensilsCrossed size={16} /> Non-Veg </button>
               </div>
             </div>
@@ -251,12 +295,27 @@ const Menu: React.FC = () => {
                   <div className="absolute px-2 py-1 text-sm font-bold text-black bg-yellow-500 rounded-full top-2 right-2">
                     €{item.price.toFixed(2)}
                   </div>
-                  <div className="absolute top-2 left-2">
-                    {!item.isDietaryNeutral && (item.isVeg ? (
-                      <div className="p-1 bg-green-500 rounded-full"><Leaf size={14} className="text-white" /></div>
-                    ) : (
-                      <div className="p-1 bg-red-500 rounded-full"><UtensilsCrossed size={14} className="text-white" /></div>
-                    ))}
+                  <div className="absolute flex items-center gap-2 top-2 left-2">
+                    {!item.isDietaryNeutral && (
+                      <>
+                        {item.isVegan ? (
+                          <div className="inline-flex items-center gap-2 px-2 py-1 text-xs font-semibold text-white rounded bg-emerald-600">
+                            <Tag size={14} />
+                            <span>Vegan</span>
+                          </div>
+                        ) : item.isVeg ? (
+                          <div className="inline-flex items-center gap-2 px-2 py-1 text-xs font-semibold text-white bg-green-600 rounded">
+                            <Tag size={14} />
+                            <span>Veg</span>
+                          </div>
+                        ) : (
+                          <div className="inline-flex items-center gap-2 px-2 py-1 text-xs font-semibold text-white bg-red-700 rounded">
+                            <Tag size={14} />
+                            <span>Non-Veg</span>
+                          </div>
+                        )}
+                      </>
+                    )}
                   </div>
                 </div>
                 <div className="p-4">
