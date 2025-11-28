@@ -151,7 +151,7 @@ const Home: React.FC = () => {
             </p>
           </div>
           
-          {loading && <p className="text-center">Loading featured dishes...</p>}
+          {loading && <p className="text-center">Loading featured dishes....</p>}
           {error && <p className="text-center text-red-500">{error}</p>}
           
           {!loading && !error && (
