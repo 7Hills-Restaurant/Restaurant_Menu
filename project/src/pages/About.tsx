@@ -17,7 +17,7 @@ const About: React.FC = () => {
       </section>
 
       {/* Our Story Section */}
-      <section className="py-20 bg-white">
+      {/* <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
@@ -43,7 +43,7 @@ const About: React.FC = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Statistics Section */}
       {/* <section className="py-20 bg-cream">
