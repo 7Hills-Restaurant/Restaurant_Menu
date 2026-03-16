@@ -119,8 +119,8 @@ const Home: React.FC = () => {
             <div className="relative">
               <div className="transition-transform duration-500 transform bg-white shadow-2xl md:p-8 sm:p-0 rounded-3xl rotate-3 hover:rotate-0">
                 <img
-                  // src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800"
-                  src="/weekend.png"
+                  src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  // src="/weekend.png"
                   alt="Indian cuisine"
                   className="object-cover w-full h-80 rounded-2xl"
                 />
