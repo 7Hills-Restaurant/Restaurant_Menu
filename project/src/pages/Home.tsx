@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 // import { Link } from 'react-router-dom'; // Removed this import
 import axios from 'axios';
 import { ArrowRight } from 'lucide-react';
+import PromoBanner from '../components/PromoBanner';
 
 // --- Type Definitions for API Data ---
 interface Category {
@@ -74,6 +75,7 @@ const Home: React.FC = () => {
 
   return (
     <div className="pt-16">
+      <PromoBanner />
       {/* Hero Section */}
        <section className="relative flex items-center min-h-screen bg-red-900">
         {/* Background Pattern */}
