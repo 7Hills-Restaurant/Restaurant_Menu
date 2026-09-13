@@ -85,7 +85,7 @@ const Home: React.FC = () => {
         </div>
 
         <div className="relative px-4 py-20 mx-auto max-w-7xl sm:px-6 lg:px-8">
-          <div className="grid items-center gap-12 lg:grid-cols-2">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.4fr]">
             <div className="text-white">
               <h1 className="mb-6 text-5xl font-bold lg:text-6xl animate-fade-in">
                 Welcome to
@@ -116,9 +116,9 @@ const Home: React.FC = () => {
             </div>
             
             {/* Hero Image */}
-            <div className="relative lg:justify-self-end lg:w-[90%]">
-              <div className="p-1.5 transition-transform duration-500 transform shadow-2xl bg-white rounded-3xl hover:scale-[1.02]">
-                <div className="overflow-hidden bg-white rounded-[1.35rem] aspect-[21/9]">
+            <div className="relative lg:justify-self-end lg:w-full">
+              <div className="p-2 transition-transform duration-500 transform shadow-2xl bg-white rounded-3xl hover:scale-[1.02]">
+                <div className="overflow-hidden bg-white rounded-[1.35rem] aspect-[1600/674]">
                   <img
                     // src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800"
                     // src="/weekend.png"
