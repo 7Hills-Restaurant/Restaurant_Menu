@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 // import { Link } from 'react-router-dom'; // Removed this import
 import axios from 'axios';
 import { ArrowRight } from 'lucide-react';
-import PromoBanner from '../components/PromoBanner';
 
 // --- Type Definitions for API Data ---
 interface Category {
@@ -75,7 +74,6 @@ const Home: React.FC = () => {
 
   return (
     <div className="pt-16">
-      <PromoBanner />
       {/* Hero Section */}
        <section className="relative flex items-center min-h-screen bg-red-900">
         {/* Background Pattern */}
@@ -118,17 +116,20 @@ const Home: React.FC = () => {
             </div>
             
             {/* Hero Image */}
-            <div className="relative">
-              <div className="transition-transform duration-500 transform bg-white shadow-2xl md:p-8 sm:p-0 rounded-3xl rotate-3 hover:rotate-0">
-                <img
-                  src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800"
-                  // src="/weekend.png"
-                  alt="Indian cuisine"
-                  className="object-cover w-full h-80 rounded-2xl"
-                />
-                <div className="absolute px-4 py-2 font-bold text-orange-800 bg-yellow-400 rounded-full shadow-lg -top-4 -right-4">
-                  Authentic Indian
+            <div className="relative lg:justify-self-end lg:w-[90%]">
+              <div className="p-1.5 transition-transform duration-500 transform shadow-2xl bg-white rounded-3xl hover:scale-[1.02]">
+                <div className="overflow-hidden bg-white rounded-[1.35rem] aspect-[21/9]">
+                  <img
+                    // src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800"
+                    // src="/weekend.png"
+                    src="/vinayaka.jpeg"
+                    alt="7 Hills Indian Restaurant - Ganesh Chaturthi Greetings"
+                    className="object-contain w-full h-full"
+                  />
                 </div>
+              </div>
+              <div className="absolute px-4 py-2 font-bold text-white bg-red-800 rounded-full shadow-lg -bottom-4 -left-4">
+                Authentic Indian
               </div>
             </div>
           </div>
