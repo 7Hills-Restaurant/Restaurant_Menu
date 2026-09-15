@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 // import { Link } from 'react-router-dom'; // Removed this import
 import axios from 'axios';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Gift } from 'lucide-react';
 
 // --- Type Definitions for API Data ---
 interface Category {
@@ -84,6 +84,41 @@ const Home: React.FC = () => {
           <div className="absolute w-16 h-16 border-2 border-yellow-300 rounded-full opacity-25 top-1/2 left-1/4"></div>
         </div>
 
+        {/* Offers CTA */}
+        <div className="absolute z-20 top-14 right-6 sm:top-16 sm:right-10">
+          <span className="absolute hidden italic font-bold text-yellow-300 top-0 -left-24 sm:block whitespace-nowrap rotate-[-6deg]">
+            Click me!
+          </span>
+          <svg
+            viewBox="0 0 64 56"
+            className="absolute hidden w-16 h-14 text-yellow-300 sm:block top-2 -left-16"
+            fill="none"
+          >
+            <path
+              d="M10 4 C 2 22, 22 40, 56 28"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeDasharray="5 5"
+              strokeLinecap="round"
+            />
+            <path
+              d="M48 19 L57 28 L48 42"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              fill="none"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+          <a
+            href="#offers"
+            className="inline-flex items-center gap-2 px-6 py-3 font-bold text-orange-900 transition-transform duration-200 bg-yellow-400 rounded-full shadow-lg animate-pulse hover:scale-105"
+          >
+            <Gift className="w-5 h-5" />
+            Offers
+          </a>
+        </div>
+
         <div className="relative px-4 py-20 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.4fr]">
             <div className="text-white">
@@ -144,7 +179,7 @@ const Home: React.FC = () => {
       </section>
 
       {/* Special Offers Section */}
-      <section className="py-20 bg-orange-50">
+      <section id="offers" className="py-20 scroll-mt-16 bg-orange-50">
         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <div className="mb-16 text-center">
             <h2 className="mb-4 text-4xl font-bold text-red-900 md:text-5xl">Special Offers</h2>
