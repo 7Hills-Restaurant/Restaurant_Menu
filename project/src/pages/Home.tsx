@@ -120,7 +120,7 @@ const Home: React.FC = () => {
         </div>
 
         <div className="relative px-4 py-20 mx-auto max-w-7xl sm:px-6 lg:px-8">
-          <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.4fr]">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="text-white">
               <h1 className="mb-6 text-5xl font-bold lg:text-6xl animate-fade-in">
                 Welcome to
@@ -151,20 +151,17 @@ const Home: React.FC = () => {
             </div>
             
             {/* Hero Image */}
-            <div className="relative lg:justify-self-end lg:w-full">
-              <div className="p-2 transition-transform duration-500 transform shadow-2xl bg-white rounded-3xl hover:scale-[1.02]">
-                <div className="overflow-hidden bg-white rounded-[1.35rem] aspect-[1600/674]">
-                  <img
-                    // src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800"
-                    // src="/weekend.png"
-                    src="/vinayaka.jpeg"
-                    alt="7 Hills Indian Restaurant - Ganesh Chaturthi Greetings"
-                    className="object-contain w-full h-full"
-                  />
+            <div className="relative">
+              <div className="transition-transform duration-500 transform bg-white shadow-2xl md:p-8 sm:p-0 rounded-3xl rotate-3 hover:rotate-0">
+                <img
+                  src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  // src="/weekend.png"
+                  alt="Indian cuisine"
+                  className="object-cover w-full h-80 rounded-2xl"
+                />
+                <div className="absolute px-4 py-2 font-bold text-orange-800 bg-yellow-400 rounded-full shadow-lg -top-4 -right-4">
+                  Authentic Indian
                 </div>
-              </div>
-              <div className="absolute px-4 py-2 font-bold text-white bg-red-800 rounded-full shadow-lg -bottom-4 -left-4">
-                Authentic Indian
               </div>
             </div>
           </div>
