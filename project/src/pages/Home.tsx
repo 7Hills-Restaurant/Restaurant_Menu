@@ -143,6 +143,36 @@ const Home: React.FC = () => {
         </div>
       </section>
 
+      {/* Special Offers Section */}
+      <section className="py-20 bg-orange-50">
+        <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+          <div className="mb-16 text-center">
+            <h2 className="mb-4 text-4xl font-bold text-red-900 md:text-5xl">Special Offers</h2>
+            <div className="w-24 h-1 mx-auto mb-6 bg-yellow-500"></div>
+            <p className="max-w-3xl mx-auto text-xl text-gray-700">
+              Don't miss out on our latest deals and celebrations
+            </p>
+          </div>
+
+          <div className="grid max-w-4xl gap-8 mx-auto sm:grid-cols-2">
+            <div className="overflow-hidden transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl hover:-translate-y-2">
+              <img
+                src="/offer1.jpeg"
+                alt="7 Hills Student Menu Offer - Only €15"
+                className="object-contain w-full h-auto"
+              />
+            </div>
+            <div className="overflow-hidden transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl hover:-translate-y-2">
+              <img
+                src="/offer2.jpeg"
+                alt="7 Hills Beer Festival Offer - Buy 1 Get 1 Free"
+                className="object-contain w-full h-auto"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Featured Dishes Section */}
       <section className="py-20 bg-white">
         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
