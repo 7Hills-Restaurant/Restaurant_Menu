@@ -84,8 +84,7 @@ const Home: React.FC = () => {
           <div className="absolute w-16 h-16 border-2 border-yellow-300 rounded-full opacity-25 top-1/2 left-1/4"></div>
         </div>
 
-        {/* Offers CTA - commented out */}
-        {false && (
+        {/* Offers CTA */}
         <div className="absolute z-20 top-14 right-6 sm:top-16 sm:right-10">
           <span className="absolute hidden italic font-bold text-yellow-300 top-0 -left-24 sm:block whitespace-nowrap rotate-[-6deg]">
             Click me!
@@ -119,7 +118,6 @@ const Home: React.FC = () => {
             Offers
           </a>
         </div>
-        )}
 
         <div className="relative px-4 py-20 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-2">
@@ -177,8 +175,7 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Special Offers Section - commented out */}
-      {false && (
+      {/* Special Offers Section */}
       <section id="offers" className="py-20 scroll-mt-16 bg-orange-50">
         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <div className="mb-16 text-center">
@@ -189,25 +186,24 @@ const Home: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid max-w-4xl gap-8 mx-auto sm:grid-cols-2">
-            <div className="overflow-hidden transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl hover:-translate-y-2">
+          <div className="flex justify-center max-w-4xl gap-8 mx-auto">
+            <div className="w-full max-w-md overflow-hidden transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl hover:-translate-y-2">
               <img
                 src="/offer1.jpeg"
                 alt="7 Hills Student Menu Offer - Only €15"
                 className="object-contain w-full h-auto"
               />
             </div>
-            <div className="overflow-hidden transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl hover:-translate-y-2">
+            {/* <div className="overflow-hidden transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl hover:-translate-y-2">
               <img
                 src="/offer2.jpeg"
                 alt="7 Hills Beer Festival Offer - Buy 1 Get 1 Free"
                 className="object-contain w-full h-auto"
               />
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
-      )}
 
       {/* Featured Dishes Section */}
       <section className="py-20 bg-white">
