@@ -84,7 +84,8 @@ const Home: React.FC = () => {
           <div className="absolute w-16 h-16 border-2 border-yellow-300 rounded-full opacity-25 top-1/2 left-1/4"></div>
         </div>
 
-        {/* Offers CTA */}
+        {/* Offers CTA - commented out */}
+        {false && (
         <div className="absolute z-20 top-14 right-6 sm:top-16 sm:right-10">
           <span className="absolute hidden italic font-bold text-yellow-300 top-0 -left-24 sm:block whitespace-nowrap rotate-[-6deg]">
             Click me!
@@ -118,6 +119,7 @@ const Home: React.FC = () => {
             Offers
           </a>
         </div>
+        )}
 
         <div className="relative px-4 py-20 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-2">
@@ -175,7 +177,8 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Special Offers Section */}
+      {/* Special Offers Section - commented out */}
+      {false && (
       <section id="offers" className="py-20 scroll-mt-16 bg-orange-50">
         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <div className="mb-16 text-center">
@@ -204,6 +207,7 @@ const Home: React.FC = () => {
           </div>
         </div>
       </section>
+      )}
 
       {/* Featured Dishes Section */}
       <section className="py-20 bg-white">

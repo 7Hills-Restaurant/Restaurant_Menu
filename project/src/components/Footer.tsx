@@ -48,7 +48,7 @@ const Footer: React.FC = () => {
                 <span>Wednesday - Sunday:</span>
                 <span>11:30 – 14:30 & 18:00 – 22:30</span>
               </div>
-          
+
             </div>
           </div>
 
