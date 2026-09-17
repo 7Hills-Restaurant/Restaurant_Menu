@@ -34,18 +34,9 @@ const Footer: React.FC = () => {
           <div className="text-center">
             <h3 className="text-2xl font-bold mb-6 text-yellow-400">Hours of Operation</h3>
             <div className="space-y-2">
-          
+
               <div className="flex justify-between">
-                <span>Monday:</span>
-                <span>11:30 – 14:30 & 18:00 – 22:30</span>
-              </div>
-                 <div className="flex justify-between">
-                <span>Tuesday:</span>
-                <span>Closed</span>
-              </div>
-              
-              <div className="flex justify-between">
-                <span>Wednesday - Sunday:</span>
+                <span>Monday - Sunday:</span>
                 <span>11:30 – 14:30 & 18:00 – 22:30</span>
               </div>
 
