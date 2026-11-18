@@ -36,17 +36,7 @@ const Footer: React.FC = () => {
             <div className="space-y-2">
 
               <div className="flex justify-between">
-                <span>Monday:</span>
-                <span>17:00 – 22:00</span>
-              </div>
-
-              <div className="flex justify-between">
-                <span>Tuesday:</span>
-                <span>Closed</span>
-              </div>
-
-              <div className="flex justify-between">
-                <span>Wednesday:</span>
+                <span>Monday - Wednesday:</span>
                 <span>17:00 – 22:00</span>
               </div>
 
