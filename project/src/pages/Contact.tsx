@@ -77,8 +77,13 @@ const Contact: React.FC = () => {
               </div>
 
               <div className="flex justify-between">
-                <span>Thursday - Sunday:</span>
+                <span>Thursday - Saturday:</span>
                 <span>11:30 – 14:30 & 17:00 – 22:00</span>
+              </div>
+
+              <div className="flex justify-between">
+                <span>Sunday:</span>
+                <span>Closed</span>
               </div>
 
             </div>
