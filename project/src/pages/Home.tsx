@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 // import { Link } from 'react-router-dom'; // Removed this import
 import axios from 'axios';
-import { ArrowRight, Gift } from 'lucide-react';
+import { ArrowRight, Gift, CalendarCheck } from 'lucide-react';
 
 // --- Type Definitions for API Data ---
 interface Category {
@@ -133,19 +133,31 @@ const Home: React.FC = () => {
                 From aromatic spices to traditional recipes, we bring you a culinary 
                 journey that celebrates the rich heritage of Indian cuisine.
               </p>
-               <div className="flex flex-col gap-4 sm:flex-row">
+               <div className="flex flex-wrap items-center gap-3 sm:gap-4">
                  <a
                    href="/menu"
-                   className="flex items-center justify-center px-8 py-4 text-lg font-bold text-red-900 transition-all duration-300 transform bg-white rounded-full hover:bg-orange-50 hover:scale-105 group"
+                   className="flex items-center justify-center px-4 py-2 text-sm font-bold text-red-900 transition-all duration-300 transform bg-white rounded-full whitespace-nowrap sm:px-5 sm:py-2.5 sm:text-base hover:bg-orange-50 hover:scale-105 group"
                  >
                    Explore Menu
-                   <ArrowRight className="w-5 h-5 ml-2 transition-transform duration-200 group-hover:translate-x-1" />
+                   <ArrowRight className="w-4 h-4 ml-2 transition-transform duration-200 sm:w-5 sm:h-5 group-hover:translate-x-1" />
                  </a>
                  <a
                    href="tel:+32470652489"
-                   className="flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-300 transform border-2 border-white rounded-full hover:bg-white hover:text-red-900 hover:scale-105"
+                   className="flex items-center justify-center px-4 py-2 text-sm font-bold text-white transition-all duration-300 transform border-2 border-white rounded-full whitespace-nowrap sm:px-5 sm:py-2.5 sm:text-base hover:bg-white hover:text-red-900 hover:scale-105"
                  >
                    Call Now
+                 </a>
+                 <a
+                   href="https://www.google.com/maps/reserve/v/dine/c/TRFU46m_mU0?source=pa&hl=en-IN"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   className="relative group"
+                 >
+                   <span className="absolute inset-0 bg-yellow-400 rounded-full opacity-60 animate-ping"></span>
+                   <span className="relative flex items-center justify-center h-full gap-2 px-4 py-2 text-sm font-bold text-red-900 transition-all duration-300 bg-yellow-400 border-2 border-white rounded-full shadow-lg whitespace-nowrap sm:px-5 sm:py-2.5 sm:text-base group-hover:bg-yellow-300 group-hover:scale-105 animate-bounce [animation-iteration-count:3]">
+                     <CalendarCheck className="w-4 h-4 sm:w-5 sm:h-5" />
+                     Reserve a Table
+                   </span>
                  </a>
                </div>
             </div>

@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu as MenuIcon, X } from 'lucide-react';
-import logo from '../assets/logo.png'; // Adjust the path as necessary  
+import { Menu as MenuIcon, X, CalendarCheck } from 'lucide-react';
+import logo from '../assets/logo.png'; // Adjust the path as necessary
+
+const RESERVE_URL = 'https://www.google.com/maps/reserve/v/dine/c/TRFU46m_mU0?source=pa&hl=en-IN';
 
 const Header: React.FC = () => {
   const location = useLocation();
@@ -45,6 +47,18 @@ const Header: React.FC = () => {
                 {item.label}
               </Link>
             ))}
+            <a
+              href={RESERVE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="relative group"
+            >
+              <span className="absolute inset-0 bg-yellow-400 rounded-full opacity-50 animate-ping"></span>
+              <span className="relative flex items-center gap-2 px-4 py-2 text-sm font-bold text-red-900 whitespace-nowrap transition-all duration-300 bg-yellow-400 rounded-full shadow-md group-hover:bg-yellow-300 group-hover:scale-105 animate-bounce [animation-iteration-count:3]">
+                <CalendarCheck className="w-4 h-4" />
+                Reserve a Table
+              </span>
+            </a>
           </div>
 
           {/* Mobile menu button */}
@@ -77,6 +91,16 @@ const Header: React.FC = () => {
                 {item.label}
               </Link>
             ))}
+            <a
+              href={RESERVE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setIsMenuOpen(false)}
+              className="flex items-center justify-center gap-2 px-3 py-3 mt-2 text-base font-bold text-red-900 bg-yellow-400 rounded-full hover:bg-yellow-300"
+            >
+              <CalendarCheck className="w-5 h-5" />
+              Reserve a Table
+            </a>
           </div>
         </div>
       )}
