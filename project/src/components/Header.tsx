@@ -53,7 +53,7 @@ const Header: React.FC = () => {
               rel="noopener noreferrer"
               className="relative group"
             >
-              <span className="absolute inset-0 bg-yellow-400 rounded-full opacity-50 animate-ping"></span>
+              <span aria-hidden="true" className="absolute inset-0 bg-yellow-400 rounded-full pointer-events-none opacity-50 animate-ping"></span>
               <span className="relative flex items-center gap-2 px-4 py-2 text-sm font-bold text-red-900 whitespace-nowrap transition-all duration-300 bg-yellow-400 rounded-full shadow-md group-hover:bg-yellow-300 group-hover:scale-105 animate-bounce [animation-iteration-count:3]">
                 <CalendarCheck className="w-4 h-4" />
                 Reserve a Table

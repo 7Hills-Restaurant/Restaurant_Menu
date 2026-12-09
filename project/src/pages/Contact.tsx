@@ -57,27 +57,24 @@ const Contact: React.FC = () => {
                 <Clock className="text-black" size={24} />
               </div>
               <h3 className="text-xl font-bold text-red-900 mb-2">Hours</h3>
-               <div className="text-center">
-          
-            <div className="space-y-2">
-
-              <div className="flex justify-between">
-                <span>Monday - Wednesday:</span>
-                <span>17:00 – 22:00</span>
-              </div>
-
-              <div className="flex justify-between">
-                <span>Thursday - Saturday:</span>
-                <span>11:30 – 14:30 & 17:00 – 22:00</span>
-              </div>
-
-              <div className="flex justify-between">
-                <span>Sunday:</span>
-                <span>Closed</span>
-              </div>
-
-            </div>
-          </div>
+              <table className="mx-auto text-left text-gray-700">
+                <tbody className="align-top">
+                  <tr>
+                    <td className="py-1 pr-4 font-semibold whitespace-nowrap">Monday - Wednesday</td>
+                    <td className="py-1 whitespace-nowrap">17:00 – 22:00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-1 pr-4 font-semibold whitespace-nowrap">Thursday - Saturday</td>
+                    <td className="py-1 whitespace-nowrap">
+                      11:30 – 14:30<br />17:00 – 22:00
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="py-1 pr-4 font-semibold whitespace-nowrap">Sunday</td>
+                    <td className="py-1 whitespace-nowrap">Closed</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
